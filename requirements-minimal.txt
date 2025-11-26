@@ -1,0 +1,10 @@
+torch
+transformers
+scikit-learn
+spacy
+pandas
+numpy
+openai
+streamlit
+python-dotenv
+pydantic
